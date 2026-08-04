@@ -6,6 +6,7 @@
 [[ $- != *i* ]] && return
 
 export SUDO_EDITOR=/usr/bin/nvim
+export EDITOR=/usr/bin/nvim
 
 export DOTFILES=$HOME/.dotfiles
 
@@ -35,3 +36,4 @@ export PATH="$HOME/.cargo/bin:$PATH"
 # Cross compilers for OS dev
 export PATH="$HOME/opt/cross/i686-elf/bin:$PATH"
 export PATH="$HOME/opt/cross/x86_64-elf/bin:$PATH"
+. "$HOME/.cargo/env"
