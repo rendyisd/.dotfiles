@@ -9,7 +9,7 @@ Plug('nvim-telescope/telescope.nvim')
 Plug('navarasu/onedark.nvim')
 Plug('folke/tokyonight.nvim')
 
-Plug('nvim-treesitter/nvim-treesitter', { ['tag'] = 'v0.10.0', ['do'] = ':TSUpdate' })
+Plug('nvim-treesitter/nvim-treesitter', { ['branch'] = 'main', ['do'] = ':TSUpdate' })
 
 Plug('mbbill/undotree')
 
@@ -28,5 +28,7 @@ Plug('nvim-tree/nvim-web-devicons')
 Plug('windwp/nvim-autopairs')
 
 Plug('lervag/vimtex')
+
+Plug('obsidian-nvim/obsidian.nvim', { ['tag'] = '*' })
 
 vim.call('plug#end')
